@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swapnil Das</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="city" aria-hidden="true"></canvas>
+<div class="flash" id="flash" aria-hidden="true"></div>
+
+<header class="nav">
+  <button class="logo" id="logo" type="button" title="Replay the lights" aria-label="Replay the skyline lights">SD</button>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#plan">90 days</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="rail" id="rail" aria-hidden="true">
+  <div class="track"></div>
+  <div class="fill" id="fill"></div>
+  <a href="#about" tabindex="-1" style="top:0%"><span>About</span></a>
+  <a href="#projects" tabindex="-1" style="top:25%"><span>Projects</span></a>
+  <a href="#experience" tabindex="-1" style="top:50%"><span>Experience</span></a>
+  <a href="#plan" tabindex="-1" style="top:75%"><span>90 days</span></a>
+  <a href="#contact" tabindex="-1" style="top:100%"><span>Contact</span></a>
+</div>
+
+<main>
+  <section class="hero" id="top">
+    <p class="eyebrow">AI student · Northeastern · Queens to Boston</p>
+    <h1 aria-label="Swapnil Das"><span class="n1">Swapnil</span><span class="n2">Das</span></h1>
+    <p class="role">AI <i>/</i> ML <i>/</i> Full-stack</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn alt" href="#plan">Plan my first 90 days</a>
+      <a class="btn" id="resumeBtn" href="resume.pdf" hidden>Resume</a>
+    </div>
+    <ul class="icons">
+      <li><a href="https://github.com/swapnildas-dev" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg></a></li>
+      <li><a href="https://linkedin.com/in/swapnildas-cs" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a></li>
+      <li><a href="mailto:das.swap@northeastern.edu" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></li>
+    </ul>
+    <p class="hint">Scroll to fly through the city</p>
+  </section>
+
+  <section class="block" id="about">
+    <header class="sh"><span class="stopno">1</span><h2>About</h2></header>
+    <div class="panel about">
+      <div>
+        <p>I'm an AI student at Northeastern with a minor in economics, from Queens and now in Boston. I build machine learning and full-stack projects, and I'm most interested in AI for healthcare and fintech.</p>
+        <p>Before Northeastern I studied computer science at Fordham and worked in campus IT support, helping 500+ people with their hardware, software and accounts.</p>
+        <p class="aside">Away from a screen: basketball, lifting, Dragon Ball, Kamen Rider and Pokémon.</p>
+      </div>
+      <div class="facts">
+        <h3>Education</h3>
+        <dl>
+          <dt>Northeastern University</dt>
+          <dd>B.S. Artificial Intelligence, Khoury College of Computer Sciences. Minor in Economics. Fall 2026 to present.</dd>
+          <dt>Fordham University</dt>
+          <dd>B.S. Computer Science, minor in Economics. GPA 3.5, Dean's List. Aug 2024 to May 2026.</dd>
+        </dl>
+        <h3>Certifications</h3>
+        <ul class="plain">
+          <li>Stanford / DeepLearning.AI: Supervised Machine Learning</li>
+          <li>IBM: Python for Data Science</li>
+          <li>CodePath: Technical Interview Prep</li>
+          <li>CodePath: Foundations of AI Engineering</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel skills">
+      <div><h3>Languages</h3><ul class="stack"><li>Python</li><li>SQL</li><li>C++</li><li>JavaScript</li><li>HTML/CSS</li></ul></div>
+      <div><h3>ML and AI</h3><ul class="stack"><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>OpenCV</li></ul></div>
+      <div><h3>Data</h3><ul class="stack"><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Excel</li></ul></div>
+      <div><h3>Web and tools</h3><ul class="stack"><li>React</li><li>Next.js</li><li>Flask</li><li>Firebase</li><li>Supabase</li><li>Git</li><li>Jupyter</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" id="projects">
+    <header class="sh"><span class="stopno">2</span><h2>Projects</h2></header>
+    <div class="grid">
+      <article class="card">
+        <div class="meta"><span class="chip live">Live</span><span>Summer 2026</span></div>
+        <h3>DermAI</h3>
+        <p>A skin lesion classifier trained on the HAM10000 dermoscopic image dataset: 10,000+ images across 7 lesion categories. I fine-tuned EfficientNetB0 to reach 77.4% validation accuracy, built a preprocessing and augmentation pipeline to address class imbalance, and deployed it as a live app on Streamlit Community Cloud.</p>
+        <p class="note">A learning project. It is not a diagnostic tool and shouldn't be used to assess a real skin condition.</p>
+        <ul class="stack"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>EfficientNetB0</li><li>Streamlit</li></ul>
+        <p class="links"><a href="https://github.com/swapnildas-dev/DermAI">Code on GitHub</a></p>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip wip">In progress</span><span>Summer 2026</span></div>
+        <h3>RosaBloom</h3>
+        <p>A full-stack Progressive Web App for managing PCOS. People track symptoms and log daily mood, energy and food check-ins. R.AI, an AI companion built on OpenRouter, gives safety-first food guidance and check-ins. Auth and data run on WorkOS and Supabase, and it is being deployed to Netlify.</p>
+        <ul class="stack"><li>Next.js 14</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>WorkOS</li><li>OpenRouter</li></ul>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip">Hackathon</span><span>Spring 2026</span></div>
+        <h3>CampusCompass</h3>
+        <p>A web platform that helps students find affordable resources such as food banks, housing and scholarships, using real-time Firebase queries. Built in 24 hours with a team of four. It has search and filtering across 300+ listings and an AI chatbot for personalized recommendations.</p>
+        <ul class="stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Firebase</li></ul>
+      </article>
+      <article class="card">
+        <div class="meta"><span class="chip">Analysis</span><span>Fall 2025</span></div>
+        <h3>NBA Player Performance Analysis</h3>
+        <p>An analysis of 450+ NBA players on how age, position and shot selection relate to scoring efficiency. I built a pipeline to clean a public Kaggle dataset and looked at age against scoring from 2015 to 2019.</p>
+        <p class="finding"><b>Finding</b> Three-point attempts rose sharply after the 2015 season, as the league's three-point shift took off in the years after Stephen Curry became a superstar.</p>
+        <ul class="stack"><li>Python</li><li>Pandas</li><li>Matplotlib</li><li>Jupyter</li></ul>
+        <p class="links"><a href="https://github.com/swapnildas-dev/nba-scoring-analysis">Code on GitHub</a></p>
+      </article>
+    </div>
+    <p class="more"><a href="https://github.com/swapnildas-dev">More on GitHub</a></p>
+  </section>
+
+  <section class="block" id="experience">
+    <header class="sh"><span class="stopno">3</span><h2>Experience</h2></header>
+    <div class="panel jobs">
+      <article class="job">
+        <div class="when"><b>Jun to Aug 2026</b><span>Fordham University</span></div>
+        <div>
+          <h3>Enrollment Technology Technical Assistant</h3>
+          <ul class="plain">
+            <li>Imaged and deployed 50+ devices for the Enrollment Technology team.</li>
+            <li>Resolved 50+ IT tickets in Freshworks at a 15 minute average, and cut recurring troubleshooting requests by 10%.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="when"><b>Sep 2025 to May 2026</b><span>Fordham University</span></div>
+        <div>
+          <h3>IT Support Assistant, Help Desk</h3>
+          <ul class="plain">
+            <li>Resolved hardware, software and account issues for 500+ users across Windows and macOS, about 20 tickets a week in ServiceNow.</li>
+            <li>Reviewed ticket trends to find recurring issues, reducing repeat escalations by 15%.</li>
+            <li>Configured and rolled out Microsoft 365 (Outlook, OneDrive, MFA) across 350+ campus devices.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="plan">
+    <header class="sh"><span class="stopno">4</span><h2>My first 90 days at your company</h2></header>
+    <p class="lead">Tell me about the role and I'll draft a plan for my first three months, tied to what I've actually built.</p>
+    <div class="panel">
+      <form id="planForm" novalidate>
+        <div class="row2">
+          <label for="company"><span>Company</span><input id="company" name="company" maxlength="80" placeholder="Acme Health" autocomplete="off"></label>
+          <label for="role"><span>Role</span><input id="role" name="role" maxlength="80" placeholder="ML Engineer Intern" autocomplete="off"></label>
+        </div>
+        <label for="jd"><span>Job description or team blurb</span><textarea id="jd" name="jd" rows="6" maxlength="4000" placeholder="Paste the posting, or a few lines on what the team builds and what the role owns. More detail gives a better plan."></textarea></label>
+        <div class="formfoot">
+          <button class="btn primary" id="go" type="submit">Plan my first 90 days</button>
+          <span id="count" class="count">0 / 4000</span>
+          <span id="status" class="status" role="status"></span>
+        </div>
+      </form>
+    </div>
+    <div class="panel out" id="out" aria-live="polite"></div>
+  </section>
+
+  <section class="block" id="contact">
+    <header class="sh"><span class="stopno">5</span><h2>Contact</h2></header>
+    <div class="panel contact">
+      <div>
+        <p class="big">Open to co-op roles in AI, ML, data and software.</p>
+        <p><a class="mail" href="mailto:das.swap@northeastern.edu">das.swap@northeastern.edu</a></p>
+        <p class="links"><a href="https://github.com/swapnildas-dev">GitHub</a><a href="https://linkedin.com/in/swapnildas-cs">LinkedIn</a></p>
+      </div>
+      <div class="hoop" id="hoop">
+        <svg viewBox="0 0 220 150" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="150" y="6" width="56" height="38" rx="2" stroke="#9aa7c2" stroke-width="2"/>
+          <rect x="166" y="22" width="24" height="16" stroke="#9aa7c2" stroke-width="1.5"/>
+          <path d="M156 52h44" stroke="#ff3b4a" stroke-width="4"/>
+          <path d="M158 54l7 28M170 54l3 28M182 54l-3 28M194 54l-7 28M163 66h26M165 76h22" stroke="#9aa7c2" stroke-width="1.2"/>
+          <path d="M178 44v8" stroke="#9aa7c2" stroke-width="2"/>
+        </svg>
+        <button class="ball" id="ball" type="button" aria-label="Take a shot"></button>
+        <span class="shotmsg" id="shotmsg" role="status">Take a shot.</span>
+      </div>
+    </div>
+    <p class="foot">Built with Three.js. Skyline lights replay if you press SD, top left.</p>
+  </section>
+</main>
+
+<script src="app.js" defer></script>
+<script type="module" src="city.js"></script>
+</body>
+</html>
